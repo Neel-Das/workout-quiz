@@ -1,0 +1,4 @@
+# Only the quiz page is published. Notes and the flyer stay local.
+*
+!index.html
+!.gitignore
